@@ -17,7 +17,7 @@ CSV_PATH = BASE_DIR / "data" / "marks.csv"
 
 # Configuration for marks calculation (default 100 marks per subject)
 # Set to None if maximum marks should not be assumed
-DEFAULT_MAX_MARKS_PER_SUBJECT: Optional[int] = 30
+DEFAULT_MAX_MARKS_PER_SUBJECT: Optional[int] = 50
 
 app = Flask(
     __name__,
